@@ -1,4 +1,4 @@
-# Hotel Booking System
+# Direct Hotel Booking System
 
 A comprehensive hotel reservation and package booking platform built with Spring Boot 3 and PostgreSQL 17.
 
@@ -270,3 +270,6 @@ For support and questions:
 - [ ] CI/CD pipeline setup
 - [ ] Comprehensive test coverage
 - [ ] Performance optimization
+=======
+
+
